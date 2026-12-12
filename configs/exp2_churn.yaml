@@ -1,0 +1,4 @@
+include: base.yaml
+name: exp2_churn
+churn_enabled: true
+mass_failure_enabled: false

@@ -1,0 +1,4 @@
+include: base.yaml
+name: exp1_stable
+churn_enabled: false
+mass_failure_enabled: false

@@ -1,0 +1,33 @@
+# Вариант 70: Kademlia, 1000 узлов, 8% отказов, 16550 запросов
+variant: 70
+seed: 2026
+network:
+  nodes: 1000
+  area: 1000            # узлы размещаются в квадрате area x area (усл. ед.)
+  lat_base_ms: 5        # задержка канала = lat_base_ms + расстояние / lat_per_ms
+  lat_per_ms: 10
+workload:
+  queries: 16550
+  keys: 2000            # число хранимых ключей
+  duration_s: 1800      # 30 минут модельного времени
+timeouts:
+  rpc_timeout_s: 0.5
+  lookup_timeout_s: 5.0
+churn:
+  mean_session_s: 450   # среднее время жизни узла 7.5 мин
+  offline_fraction: 0.08
+mass_failure:
+  fraction: 0.08
+  time_s: 900
+kademlia:
+  id_bits: 160
+  k: 20
+  alpha: 3
+  refresh_interval_s: 600
+  refresh_check_s: 60
+pingpong:
+  links_per_join: 4     # при входе узел соединяется с 4 случайными узлами
+  min_degree: 3
+  ttl: 6
+  keepalive_s: 30
+  replicas: 3

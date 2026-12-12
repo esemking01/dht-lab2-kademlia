@@ -1,0 +1,4 @@
+include: base.yaml
+name: exp3_mass
+churn_enabled: true
+mass_failure_enabled: true
